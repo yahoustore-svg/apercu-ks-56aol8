@@ -1,0 +1,91 @@
+[
+  {
+    "nom": "matcha",
+    "source": "DeMVSz4t8B7-1.mp4",
+    "ratio": 0.55,
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1280,
+    "start": 4.697506000000001,
+    "duration": 4.05,
+    "sourceDuration": 8.797506
+  },
+  {
+    "nom": "petrir",
+    "source": "Dc-xnm-xgmR-1.mp4",
+    "ratio": 0.12,
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1280,
+    "start": 1.21173876,
+    "duration": 5,
+    "sourceDuration": 10.097823
+  },
+  {
+    "nom": "four",
+    "source": "Dc-xnm-xgmR-1.mp4",
+    "ratio": 0.76,
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1280,
+    "start": 5.997823,
+    "duration": 4.05,
+    "sourceDuration": 10.097823
+  },
+  {
+    "nom": "cinnamon",
+    "source": "Dc0XH6qxmQz-1.mp4",
+    "ratio": 0.15,
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1280,
+    "start": 2.4933945,
+    "duration": 5,
+    "sourceDuration": 16.62263
+  },
+  {
+    "nom": "vitrine",
+    "source": "Demtb7YxTwg-1.mp4",
+    "ratio": 0.25,
+    "crop": [
+      0,
+      260,
+      720,
+      1020
+    ],
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1020,
+    "start": 1.415703,
+    "duration": 4.197109,
+    "sourceDuration": 5.662812
+  },
+  {
+    "nom": "barista",
+    "source": "DdQ7aJ9xJ8A-1.mp4",
+    "ratio": 0.55,
+    "crop": [
+      0,
+      300,
+      720,
+      980
+    ],
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 980,
+    "start": 6.818129450000001,
+    "duration": 5,
+    "sourceDuration": 12.396599
+  },
+  {
+    "nom": "soiree",
+    "source": "DgFVuG9I2V9-1.mp4",
+    "ratio": 0.65,
+    "mime": "video/mp4;codecs=avc1.42E01E",
+    "width": 720,
+    "height": 1280,
+    "start": 32.04051955,
+    "duration": 5,
+    "sourceDuration": 49.293107
+  }
+]
